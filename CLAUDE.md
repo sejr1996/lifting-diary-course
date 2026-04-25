@@ -4,6 +4,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 @AGENTS.md
 
+## IMPORTANT: Always Consult `/docs` First
+
+Before generating any code, **always read the relevant documentation file in the `/docs` directory** of this project. These files contain project-specific decisions, patterns, and constraints that take precedence over general knowledge. Do not write code for a feature or area without first checking whether a corresponding doc exists in `/docs`.
+
 ## Commands
 
 ```bash
@@ -20,6 +24,8 @@ No test runner is configured yet.
 - **React 19**
 - **Tailwind CSS 4** (via `@tailwindcss/postcss`) — v4 has breaking changes from v3; no `tailwind.config.*` file, configuration lives in CSS
 - **TypeScript 5** (strict mode off by default; check `tsconfig.json`)
+
+- /docs/ui.md
 
 ## Architecture
 
